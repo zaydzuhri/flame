@@ -1,5 +1,11 @@
 <div align="center">
 
+# Tasklets
+
+From the paper: https://arxiv.org/abs/2611.27607
+
+See the `tasklets` folder for our source code!
+
 # 🔥 Flame: Flash Language Modeling Made Easy
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/fla-org/flame)
